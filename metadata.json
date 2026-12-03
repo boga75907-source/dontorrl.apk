@@ -1,0 +1,6 @@
+{
+  "name": "PES 2013 Face Studio",
+  "description": "Professional 3D Face, Hair, Texture, IMG/BIN and EDIT.bin Studio for PES 2013 PC",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
